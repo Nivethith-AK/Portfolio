@@ -16,7 +16,7 @@ export const skillCategories: SkillCategory[] = [
     id: "ai-ml",
     title: "AI & Machine Learning",
     subtitle: "Deep Learning, Autonomous Multi-Agent Pipelines & Explainable AI",
-    evidence: "Syntrix AI (LangGraph multi-agent pipeline, SHAP explainability) · LURZ AI · Microsoft AI & ML Specialization",
+    evidence: "DevConcord AI (6-agent LangGraph pipeline, SHAP explainability) · LURZ AI · Microsoft AI & ML Specialization",
     skills: [
       { name: "PyTorch & Deep Learning", level: 92 },
       { name: "LangGraph & Agentic Workflows", level: 94 },
@@ -30,7 +30,7 @@ export const skillCategories: SkillCategory[] = [
     id: "data-science",
     title: "Data Science & Analytics",
     subtitle: "Exploratory Data Analysis, Statistical Inference & Feature Pipelines",
-    evidence: "IBM Data Science Professional Certificate · IBM Applied Data Science · Automated EDA in Syntrix AI",
+    evidence: "IBM Data Science Professional Certificate · IBM Applied Data Science · Automated EDA in DevConcord AI",
     skills: [
       { name: "Python (NumPy, Pandas, SciPy)", level: 95 },
       { name: "Exploratory Data Analysis (EDA)", level: 94 },
@@ -43,14 +43,14 @@ export const skillCategories: SkillCategory[] = [
   {
     id: "software-engineering",
     title: "Software Engineering",
-    subtitle: "High-Performance Full-Stack Systems, Clean Architecture & 3D Web",
-    evidence: "Dolphin Beach Villa (Three.js, R3F, GSAP) · CVForge (React 19) · NovaStack AI · Avntae",
+    subtitle: "High-Performance Full-Stack Systems, Cross-Platform Mobile & 3D Web",
+    evidence: "PasuLK (Web & Flutter Android) · Dolphin Beach Villa (Three.js, R3F, GSAP) · CVForge (React 19) · Avntae",
     skills: [
       { name: "TypeScript & Modern JavaScript", level: 94 },
       { name: "React 19 & Next.js (App Router)", level: 95 },
+      { name: "Flutter & Android Mobile App Dev", level: 88 },
       { name: "C++ & System-Level Programming", level: 86 },
       { name: "Three.js & React Three Fiber (R3F)", level: 88 },
-      { name: "GSAP & Fluid Motion Architecture", level: 92 },
       { name: "Tailwind CSS & Design Systems", level: 96 },
     ],
   },
@@ -58,7 +58,7 @@ export const skillCategories: SkillCategory[] = [
     id: "data-backend",
     title: "Data & Backend Architecture",
     subtitle: "Distributed Queues, Relational Schemas & Microservices",
-    evidence: "Syntrix AI (FastAPI + Celery + Redis) · Table Linens (Supabase) · ADW Trust",
+    evidence: "DevConcord AI (FastAPI + pgvector + PostgreSQL) · AutoZure (BullMQ + Redis) · Table Linens (Supabase)",
     skills: [
       { name: "FastAPI & Python Web Services", level: 92 },
       { name: "Node.js & Express APIs", level: 90 },
@@ -91,6 +91,7 @@ export const marqueeTechnologies = [
   { name: "TypeScript", icon: "https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/typescript/typescript-original.svg" },
   { name: "React", icon: "https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/react/react-original.svg" },
   { name: "Next.js", icon: "https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/nextjs/nextjs-original.svg" },
+  { name: "Flutter", icon: "https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/flutter/flutter-original.svg" },
   { name: "Three.js", icon: "https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/threejs/threejs-original.svg" },
   { name: "PostgreSQL", icon: "https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/postgresql/postgresql-original.svg" },
   { name: "Docker", icon: "https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/docker/docker-original.svg" },

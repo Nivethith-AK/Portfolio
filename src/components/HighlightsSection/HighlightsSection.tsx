@@ -10,16 +10,16 @@ const highlights = [
     href: "https://github.com/Nivethith-AK/autozure",
   },
   {
-    title: "Syntrix AI Platform",
+    title: "DevConcord AI",
     tag: "Production AI",
-    image: "/projects/syntrix.webp",
-    href: "https://syntrixai-blue.vercel.app",
+    image: "/projects/devconcord.webp",
+    href: "https://www.devconcord.com/",
   },
   {
-    title: "Cooki UI Registry",
-    tag: "Open Source",
-    image: "/projects/cooki-ui.webp",
-    href: "https://cooki-ui.vercel.app",
+    title: "PasuLK Marketplace",
+    tag: "Web & Flutter",
+    image: "/projects/pasu-lk.webp",
+    href: "https://pasu-lk.vercel.app/",
   },
 ];
 

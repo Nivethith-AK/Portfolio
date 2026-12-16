@@ -14,9 +14,9 @@ const disciplinePills = [
 
 const clientAvatars = [
   "/projects/autozure.webp",
-  "/projects/syntrix.webp",
+  "/projects/devconcord.webp",
+  "/projects/pasu-lk.webp",
   "/projects/dolphin-beach-villa.webp",
-  "/projects/adw-trust.webp",
 ];
 
 export const AboutSection = () => {
@@ -51,7 +51,7 @@ export const AboutSection = () => {
             </h2>
 
             <p className="text-[15.5px] md:text-[16.5px] leading-relaxed text-muted-foreground max-w-2xl">
-              Computer Science undergraduate at IIT Colombo (University of Westminster) and Microsoft &amp; IBM certified AI practitioner — building AutoZure, Syntrix AI, and production digital platforms since 2022.
+              Computer Science undergraduate at IIT Colombo (University of Westminster) and Microsoft &amp; IBM certified AI practitioner — building DevConcord AI, PasuLK (web &amp; Flutter Android), AutoZure, and production digital platforms since 2022.
             </p>
 
             <div>

@@ -29,10 +29,10 @@ export const careerEvents: CareerEvent[] = [
   },
   {
     year: "2026",
-    title: "Architecting Autonomous AI & Intelligent Systems",
-    subtitle: "Syntrix AI · LURZ AI · CVForge",
+    title: "Architecting Autonomous AI & Full-Stack Platforms",
+    subtitle: "DevConcord AI · PasuLK · LURZ AI · CVForge",
     description:
-      "Designed and deployed production-grade AI platforms: Syntrix AI (multi-agent autonomous ML pipeline with SHAP explainability), LURZ AI (live financial market intelligence streaming), and CVForge (Gemini-powered ATS scoring system).",
+      "Designed DevConcord AI (multi-agent autonomous data intelligence pipeline with SHAP explainability), building PasuLK (Sri Lanka cattle buy-and-sell website & Flutter Android mobile app), LURZ AI (live financial market intelligence), and CVForge.",
   },
   {
     year: "Next",

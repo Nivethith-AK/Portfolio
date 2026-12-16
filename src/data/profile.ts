@@ -33,7 +33,7 @@ export const profile: Profile = {
   intro:
     "I'm a Computer Science undergraduate, AI & Data Science enthusiast, and aspiring AI Solutions Architect. I design and build end-to-end intelligent systems — from foundational machine learning and LLM orchestration to high-performance data architectures and immersive modern applications.",
   currentFocus:
-    "Building AutoZure (self-hosted visual workflow automation platform) alongside multi-agent data intelligence systems with Next.js 14, React Flow, BullMQ, LangGraph, and distributed cloud architecture.",
+    "Building PasuLK (Sri Lanka cattle buy-and-sell web platform & Flutter Android app), DevConcord AI (autonomous multi-agent data intelligence), and AutoZure.",
   location: "Colombo, Sri Lanka",
   email: "nivethith.16@gmail.com",
   availability: "Available for hire",

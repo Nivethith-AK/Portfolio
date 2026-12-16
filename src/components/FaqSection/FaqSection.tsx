@@ -19,8 +19,8 @@ const faqs = [
     a: "Yes — I am actively looking for opportunities in AI Solutions Architecture, AI/ML Engineering, Data Science, and Full-Stack Systems Engineering as well as high-impact client software builds.",
   },
   {
-    q: "What stack powers platforms like AutoZure and Syntrix AI?",
-    a: "AutoZure combines Next.js 14, React Flow, Drizzle ORM, PostgreSQL, Redis, and BullMQ DAG workers; Syntrix AI integrates FastAPI, LangGraph, Celery, MLflow, and SHAP explainability for automated data science.",
+    q: "What stack powers platforms like AutoZure, DevConcord AI, and PasuLK?",
+    a: "AutoZure combines Next.js 14, React Flow, Drizzle ORM, PostgreSQL, Redis, and BullMQ DAG workers; DevConcord AI orchestrates 6 autonomous agents across FastAPI, LangGraph, PyTorch, pgvector, MLflow, and SHAP; and PasuLK pairs a React/TypeScript web marketplace with a companion Flutter Android mobile app.",
   },
 ];
 
